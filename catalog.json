@@ -1,0 +1,37 @@
+{
+ "id": "w261",
+ "title": "聖母帖",
+ "yomi": "せいぼじょう",
+ "aliases": [],
+ "writer": "懐素",
+ "writerYomi": "かいそ",
+ "script": "草書",
+ "era": "唐",
+ "country": "中国",
+ "witnesses": [
+  {
+   "name": "懐素 千金帖・聖母帖",
+   "kind": "",
+   "holder": "",
+   "source": "showa-shinsen",
+   "url": "https://commons.wikimedia.org/wiki/File:NDL1151234_%E6%98%AD%E5%92%8C%E6%96%B0%E9%81%B8%E7%A2%91%E6%B3%95%E5%B8%96%E5%A4%A7%E8%A6%B3_%E7%AC%AC2%E8%BC%AF_%E7%AC%AC11%E5%B7%BB.pdf",
+   "images": "",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  },
+  {
+   "name": "宋拓懐素帖 (藏真帖・聖母帖)",
+   "kind": "",
+   "holder": "",
+   "source": "npm-commons",
+   "url": "https://commons.wikimedia.org/wiki/File:NPM-%E6%95%85%E5%B8%96000017_%E5%AE%8B%E6%8B%93%E6%87%B7%E7%B4%A0%E5%B8%96_%E5%86%8A.pdf",
+   "images": "15 画像",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
